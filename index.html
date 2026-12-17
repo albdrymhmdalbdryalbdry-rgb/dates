@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>تمور الوادي الجديد</title>
+</head>
+<body style="margin:0;font-family:Arial;background:#fef3c7">
+
+<div style="text-align:center;background:#5c2e00;color:#fff;padding:20px">
+<h1>🌴 تمور الوادي الجديد</h1>
+<p>كل مركز .. ليه طعمه، وليه سعره</p>
+</div>
+
+<div style="text-align:center;background:#15803d;color:#fff;padding:12px;position:sticky;top:0">
+🛒 سلة الطلبات: <span id="count">0</span> | الإجمالي: <span id="total">0</span> جنيه
+</div>
+
+<div style="max-width:500px;margin:auto;padding:12px">
+
+<h2 style="background:#92400e;color:#fff;padding:12px;border-radius:12px;text-align:center">📍 الخارجة</h2>
+<div style="background:#fff;padding:14px;border-radius:16px;margin:10px 0">
+<div style="font-size:80px;text-align:center;background:#fde68a;border-radius:12px;padding:20px">🌴</div>
+<h3>بلح سيوي - الخارجة</h3><p>طري ومسكر</p><b style="color:green">140 جنيه / كيلو</b><br><br>
+<button style="background:#f59e0b;width:100%;padding:12px;border:none;border-radius:10px;font-size:18px;font-weight:bold" onclick="addToCart(140,'سيوي الخارجة')">اطلب دلوقتي</button>
+</div>
+
+<div style="background:#fff;padding:14px;border-radius:16px;margin:10px 0">
+<div style="font-size:80px;text-align:center;background:#fde68a;border-radius:12px;padding:20px">🌴</div>
+<h3>بلح زغلول - الخارجة</h3><p>أحمر ومسكر</p><b style="color:green">90 جنيه / كيلو</b><br><br>
+<button style="background:#f59e0b;width:100%;padding:12px;border:none;border-radius:10px;font-size:18px;font-weight:bold" onclick="addToCart(90,'زغلول الخارجة')">اطلب دلوقتي</button>
+</div>
+
+<h2 style="background:#92400e;color:#fff;padding:12px;border-radius:12px;text-align:center">📍 الداخلة</h2>
+<div style="background:#fff;padding:14px;border-radius:16px;margin:10px 0">
+<div style="font-size:80px;text-align:center;background:#fde68a;border-radius:12px;padding:20px">👑🌴</div>
+<h3>بلح مجدول - الداخلة</h3><p>الملك، كبير وفاخر</p><b style="color:green">260 جنيه / كيلو</b><br><br>
+<button style="background:#f59e0b;width:100%;padding:12px;border:none;border-radius:10px;font-size:18px;font-weight:bold" onclick="addToCart(260,'مجدول الداخلة')">اطلب دلوقتي</button>
+</div>
+
+<div style="background:#fff;padding:14px;border-radius:16px;margin:10px 0">
+<div style="font-size:80px;text-align:center;background:#fde68a;border-radius:12px;padding:20px">🌴</div>
+<h3>بلح صعيدي - الداخلة</h3><p>بتاع الواحات الأصلي</p><b style="color:green">85 جنيه / كيلو</b><br><br>
+<button style="background:#f59e0b;width:100%;padding:12px;border:none;border-radius:10px;font-size:18px;font-weight:bold" onclick="addToCart(85,'صعيدي الداخلة')">اطلب دلوقتي</button>
+</div>
+
+<h2 style="background:#92400e;color:#fff;padding:12px;border-radius:12px;text-align:center">📍 باريس</h2>
+<div style="background:#fff;padding:14px;border-radius:16px;margin:10px 0">
+<div style="font-size:80px;text-align:center;background:#fde68a;border-radius:12px;padding:20px">🍯🌴</div>
+<h3>بلح سكري - باريس</h3><p>سكري زيادة</p><b style="color:green">150 جنيه / كيلو</b><br><br>
+<button style="background:#f59e0b;width:100%;padding:12px;border:none;border-radius:10px;font-size:18px;font-weight:bold" onclick="addToCart(150,'سكري باريس')">اطلب دلوقتي</button>
+</div>
+
+<div style="background:#fff;padding:14px;border-radius:16px;margin:10px 0">
+<div style="font-size:80px;text-align:center;background:#fde68a;border-radius:12px;padding:20px">🌴</div>
+<h3>بلح خلاص - باريس</h3><p>دهبي وطعمه حلو</p><b style="color:green">170 جنيه / كيلو</b><br><br>
+<button style="background:#f59e0b;width:100%;padding:12px;border:none;border-radius:10px;font-size:18px;font-weight:bold" onclick="addToCart(170,'خلاص باريس')">اطلب دلوقتي</button>
+</div>
+
+<h2 style="background:#92400e;color:#fff;padding:12px;border-radius:12px;text-align:center">📍 الفرافرة</h2>
+<div style="background:#fff;padding:14px;border-radius:16px;margin:10px 0">
+<div style="font-size:80px;text-align:center;background:#fde68a;border-radius:12px;padding:20px">🌴</div>
+<h3>بلح برحي - الفرافرة</h3><p>أصفر وطري</p><b style="color:green">200 جنيه / كيلو</b><br><br>
+<button style="background:#f59e0b;width:100%;padding:12px;border:none;border-radius:10px;font-size:18px;font-weight:bold" onclick="addToCart(200,'برحي الفرافرة')">اطلب دلوقتي</button>
+</div>
+
+<div style="background:#fff;padding:14px;border-radius:16px;margin:10px 0">
+<div style="font-size:80px;text-align:center;background:#fde68a;border-radius:12px;padding:20px">🌴</div>
+<h3>عجوة الفرافرة</h3><p>طبيعية 100%</p><b style="color:green">180 جنيه / كيلو</b><br><br>
+<button style="background:#f59e0b;width:100%;padding:12px;border:none;border-radius:10px;font-size:18px;font-weight:bold" onclick="addToCart(180,'عجوة الفرافرة')">اطلب دلوقتي</button>
+</div>
+
+</div>
+<script>
+let count=0,total=0;
+function addToCart(price,name){
+count++;total+=price;
+document.getElementById('count').innerText=count;
+document.getElementById('total').innerText=total;
+alert('تم اضافة: '+name+' 🌴');
+}
+</script>
+</body>
+</html>
